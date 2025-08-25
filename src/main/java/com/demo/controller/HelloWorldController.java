@@ -8,7 +8,8 @@ public class HelloWorldController {
 	
 	@GetMapping("/message")
 	public String getMessage() {
-		return "Pankaj Sir Academy - Bengaluru";
+
+		return "SUCCESSFULLY DEPLOYED";
 	}
 
 }
